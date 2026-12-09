@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GastroMap - Рестораны по близости</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body> 
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Gastro<span class="logo-accent">Map</span></h1>
+            </div> 
+            
+            <nav class="navigation" id="main-nav">
+                <a href="#" class="nav-link">О Нас</a>
+                <a href="#" class="nav-link">Рестораны по Близости</a>
+                 <div class="dropdown">
+               <a href="#" class="nav-link dropdown-toggle">Город</a>
+              <div class="dropdown-menu">
+            <a href="moscow.html" class="dropdown-item">Москва</a>
+            <a href="zhuk.html" class="dropdown-item">Жуковский</a>
+             </div>
+            </div>
+            </nav> 
+           
+            <div class="account-section">
+                <div class="user-info">
+                    <span class="user-name">User666</span>
+                    <div class="user-avatar">
+                        <img src="img/ivanov_266_6.jpg" class="avatar-image" alt="User avatar">
+                    </div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header> 
+
+    <section class="main-content">
+        <div class="map-section">
+            <div class="container">
+                <h1 class="section-title">Рестораны по Близости</h1>
+                <div class="map-container">
+                    <div class="map-wrapper">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d144374.23025640566!2d37.96769051689602!3d55.56985651502984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x414abf3a29b4ff65%3A0x65e9488f8b1714a7!2z0JbRg9C60L7QstGB0LrQuNC5LCDQnNC-0YHQutC-0LLRgdC60LDRjyDQvtCx0Lsu!5e0!3m2!1sru!2sru!4v1756896890622!5m2!1sru!2sru" class="google-map" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="main.js"></script>
+</body>
+</html>

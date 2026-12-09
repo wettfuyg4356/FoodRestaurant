@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GastroMap - Рестораны Жуковского</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body> 
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <h1 class="logo">Gastro<span class="logo-accent">Map</span></h1>
+            </div> 
+            
+            <nav class="navigation" id="main-nav">
+                <a href="index.html" class="nav-link">О Нас</a>
+                <a href="index.html" class="nav-link">Рестораны по Близости</a>
+                 <div class="dropdown">
+               <a href="#" class="nav-link dropdown-toggle">Город</a>
+              <div class="dropdown-menu">
+            <a href="moscow.html" class="dropdown-item">Москва</a>
+            <a href="zhuk.html" class="dropdown-item">Жуковский</a>
+             </div>
+            </div>
+            </nav> 
+           
+            <div class="account-section">
+                <div class="user-info">
+                    <span class="user-name">User666</span>
+                    <div class="user-avatar">
+                        <img src="img/ivanov_266_6.jpg" class="avatar-image" alt="User avatar">
+                    </div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header> 
+
+    <section class="main-content">
+        <div class="container">
+            <h1 class="section-title">Рестораны Жуковского</h1>
+            <div class="restaurants-grid">
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="img/207a6936719a6ab2966e274bee4a6436.jpg" alt="La Piazza">
+                    </div>
+                    <div class="restaurant-info">
+                        <h3 class="restaurant-name">La Piazza</h3>
+                        <p class="restaurant-cuisine">Итальянская кухня</p>
+                        <button class="details-btn">Узнать больше</button>
+                    </div>
+                    <div class="reviews-modal">
+                        <div class="modal-content">
+                            <h4>Отзывы о La Piazza</h4>
+                            <div class="review">
+                                <p class="review-text">"Отличная паста и пицца! Атмосфера уютная."</p>
+                                <span class="review-author">- Анна ★★★★★</span>
+                            </div>
+                            <div class="review">
+                                <p class="review-text">"Хорошее место для ужина с семьей."</p>
+                                <span class="review-author">- Михаил ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="img/9252dc8647da261a908f8ac1f2da6b69.jpg" alt="Восточный дворик">
+                    </div>
+                    <div class="restaurant-info">
+                        <h3 class="restaurant-name">Восточный дворик</h3>
+                        <p class="restaurant-cuisine">Азиатская кухня</p>
+                        <button class="details-btn">Узнать больше</button>
+                    </div>
+                    <div class="reviews-modal">
+                        <div class="modal-content">
+                            <h4>Отзывы о Восточный дворик</h4>
+                            <div class="review">
+                                <p class="review-text">"Лучшие суши в городе! Всегда свежие."</p>
+                                <span class="review-author">- Елена ★★★★★</span>
+                            </div>
+                            <div class="review">
+                                <p class="review-text">"Отличное обслуживание и вкусная еда."</p>
+                                <span class="review-author">- Дмитрий ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="img/af35e9a56fc3239786206deea832be7a.jpg" alt="Русский колорит">
+                    </div>
+                    <div class="restaurant-info">
+                        <h3 class="restaurant-name">Русский колорит</h3>
+                        <p class="restaurant-cuisine">Русская кухня</p>
+                        <button class="details-btn">Узнать больше</button>
+                    </div>
+                    <div class="reviews-modal">
+                        <div class="modal-content">
+                            <h4>Отзывы о Русский колорит</h4>
+                            <div class="review">
+                                <p class="review-text">"Настоящая русская кухня! Очень вкусные блины."</p>
+                                <span class="review-author">- Ольга ★★★★★</span>
+                            </div>
+                            <div class="review">
+                                <p class="review-text">"Уютная атмосфера и щедрые порции."</p>
+                                <span class="review-author">- Сергей ★★★★☆</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
